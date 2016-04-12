@@ -29,3 +29,5 @@ Connection circles serve for plotting relationships between nodes.
 Connection circle creates connections between individual nodes. Causality can be expresed by arrows automatically attached to each connection. The values (connection strengths) can be coded in color, opacity or line width.
 
 TODO - insert example
+
+# For developers
