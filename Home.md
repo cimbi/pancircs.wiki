@@ -6,7 +6,7 @@ PanCircs is a library to plot data directly from pandas dataframes in form of ci
 
 ## Usage
 
-*
+* [Usage examples](https://github.com/cimbi/pancircs/wiki/usage)
 
 
 ## For developers
