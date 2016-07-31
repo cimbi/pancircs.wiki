@@ -34,4 +34,4 @@ Connection circle creates connections between individual nodes. Causality can be
 ## Combination
 Circles can be combine together. User just has to be careful with the radius of each circle.
 
-![Combination of circles](https://github.com/cimbi/pancircs/master/examples/example_pics/comb.png)
+![Combination of circles](https://raw.githubusercontent.com/cimbi/pancircs/master/examples/example_pics/comb.png)
